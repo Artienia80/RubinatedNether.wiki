@@ -1,5 +1,6 @@
 # **Nether Ruby Ore**
 **Netherrack** replaceable
+
 _pCount_: 1
 
 _triangle_ placement: _belowTop_ 30 and _belowTop_ 0. (Nether Roof)
@@ -21,6 +22,9 @@ Drop Rate when mined with Iron or Diamond tools: **2-4 Molten Ruby Nugget** (Con
 
 # **Rubinated Blackstone**
 **Gilded Blackstone** replaceable
+
+_pCount_: 250
+
 
 _triangle_ placement: _absolute_ 32 and _absolute_ 200.
 
